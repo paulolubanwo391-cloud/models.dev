@@ -1,9 +1,5 @@
-.env
-.sst
-.idea
-dist
-.DS_Store
-.sync/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
 node_modules
-.opencode/package-lock.json
-packages/sdk/src/snapshot.js
